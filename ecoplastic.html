@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eco-Plastic | Buy & Sell Plastic Waste</title>
+<link rel="stylesheet" href="ecoplastic.css">
+<script src="ecoplastic.js" defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<!-- TOP BAR -->
+<div class="top-bar">
+  <p>♻ Turn your plastic waste into money with Eco-Plastic!</p>
+  <p>Support a cleaner and greener future.</p>
+</div>
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-recycle"></i> Eco<span>Plastic</span></div>
+  <div class="search-box">
+    <input id="search" placeholder="Search bottles, plastic scrap, containers...">
+    <button id="searchBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#buy">Buy Plastic</a>
+    <a href="#sell">Sell Plastic</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="nav-icons">
+    <button id="wishlistBtn"><i class="fa-regular fa-heart"></i> <span id="wishlistCount">0</span></button>
+    <button id="cartBtn"><i class="fa-solid fa-bag-shopping"></i> My Listings</button>
+  </div>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Don't waste plastic. Sell it.</h1>
+    <p>Eco-Plastic connects people who have recyclable plastic waste with buyers who can reuse it.</p>
+    <a class="btn" href="#buy">Browse plastic</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=900" alt="Plastic recycling">
+</section>
+<!-- BUY -->
+<section id="buy">
+  <h2>Buy plastic</h2>
+  <div class="filters">
+    <select id="category">
+      <option value="All">All types</option>
+      <option>PET</option><option>HDPE</option><option>LDPE</option><option>PP</option><option>Mixed</option>
+    </select>
+    <select id="sort">
+      <option value="new">Newest first</option>
+      <option value="low">Price: low to high</option>
+      <option value="high">Price: high to low</option>
+    </select>
+  </div>
+  <p id="status"></p>
+  <div class="grid" id="grid"></div>
+</section>
+<!-- SELL -->
+<section class="sell" id="sell">
+  <h2>Sell your plastic</h2>
+  <form id="sellForm">
+    <input id="name" placeholder="Product name (e.g. Used PET bottles)" required>
+    <select id="type" required>
+      <option value="">Plastic type</option>
+      <option>PET</option><option>HDPE</option><option>LDPE</option><option>PP</option><option>Mixed</option>
+    </select>
+    <div class="row">
+      <input id="qty" type="number" min="1" placeholder="Quantity (kg)" required>
+      <input id="price" type="number" min="1" placeholder="Price per kg (₹)" required>
+    </div>
+    <input id="city" placeholder="City" required>
+    <input id="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit phone number" required>
+    <label>Photo of your plastic <input id="image" type="file" accept="image/*" required></label>
+    <textarea id="desc" rows="3" placeholder="Describe your plastic" required></textarea>
+    <button class="btn" type="submit">Publish listing</button>
+  </form>
+</section>
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Eco-Plastic</h2>
+  <p>Eco-Plastic is a simple marketplace where plastic waste has value. Sellers list recyclable plastic,
+     buyers contact them directly, and less plastic ends up as pollution.</p>
+</section>
+<!-- FOOTER -->
+<footer>© <span id="year"></span> Eco-Plastic. Give plastic a second life.</footer>
+</body>
+</html>
